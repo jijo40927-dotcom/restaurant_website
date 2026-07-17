@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Savory Restaurant</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+<!-- ===================== HEADER ====================== -->
+
+<header id="header">
+
+    <div class="container">
+
+        <div class="logo">
+            <h2>Savory</h2>
+            <span>Restaurant</span>
+        </div>
+
+        <nav id="navbar">
+
+            <ul class="nav-links">
+
+                <li><a href="#" class="active">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#menu">Menu</a></li>
+
+                <li><a href="#reservation">Reservation</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <a href="#reservation" class="book-btn">
+            Book A Table
+        </a>
+
+        <div id="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ===================== HERO SECTION ====================== -->
+
+<section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="container hero-container">
+
+        <div class="hero-content">
+
+            <h1>
+                Good Food <br>
+                Great Experience
+            </h1>
+
+            <p>
+                Indulge in a delightful culinary experience where
+                flavor meets passion. Fresh ingredients,
+                expert chefs, and a warm ambience await you.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#" class="primary-btn">
+                    Book A Table
+                </a>
+
+                <a href="#" class="secondary-btn">
+                    Explore Menu
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/"
+                 alt=>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================== ABOUT SECTION ====================== -->
+
+<section class="about" id="about">
+
+    <div class="container about-container">
+
+        <div class="about-text">
+
+            <span>Our Story</span>
+
+            <h2>
+                A Passion For Food
+            </h2>
+
+            <p>
+
+                At Savory, we believe that food has the power
+                to bring people together. Every dish is crafted
+                with fresh ingredients, premium spices and
+                years of culinary expertise to create an
+                memorable dining experience.
+
+            </p>
+
+            <a href="#" class="primary-btn">
+                Read More
+            </a>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="images/about.jpg"
+                 alt="Restaurant Interior">
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================== POPULAR DISHES ====================== -->
+
+<section class="menu" id="menu">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>Popular Dishes</span>
+
+            <h2>Our Chef Recommends</h2>
+
+        </div>
+
+        <div class="menu-grid">
+
+            <!-- Dish 1 -->
+
+            <div class="menu-card">
+
+                <img src="images/salmon.jpg" alt="Grilled Salmon">
+
+                <div class="menu-content">
+
+                    <h3>Grilled Salmon</h3>
+
+                    <p>
+                        Fresh salmon grilled to perfection
+                        served with seasonal vegetables.
+                    </p>
+
+                    <span class="price">$24.99</span>
+
+                </div>
+
+            </div>
+
+            <!-- Dish 2 -->
+
+            <div class="menu-card">
+
+                <img src="images/pasta.jpg" alt="Creamy Pasta">
+
+                <div class="menu-content">
+
+                    <h3>Creamy Pasta</h3>
+
+                    <p>
+                        Homemade pasta in creamy mushroom
+                        sauce with parmesan cheese.
+                    </p>
+
+                    <span class="price">$18.99</span>
+
+                </div>
+
+            </div>
+
+            <!-- Dish 3 -->
+
+            <div class="menu-card">
+
+                <img src="images/steak.jpg" alt="Ribeye Steak">
+
+                <div class="menu-content">
+
+                    <h3>Ribeye Steak</h3>
+
+                    <p>
+                        Premium ribeye steak grilled
+                        perfectly with roasted vegetables.
+                    </p>
+
+                    <span class="price">$28.99</span>
+
+                </div>
+
+            </div>
+
+            <!-- Dish 4 -->
+
+            <div class="menu-card">
+
+                <img src="images/cake.jpg" alt="Chocolate Lava Cake">
+
+                <div class="menu-content">
+
+                    <h3>Chocolate Lava Cake</h3>
+
+                    <p>
+                        Warm chocolate cake with
+                        gooey center served with ice cream.
+                    </p>
+
+                    <span class="price">$9.99</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================== RESERVATION ====================== -->
+
+<section class="reservation" id="reservation">
+
+    <div class="container reservation-container">
+
+        <div class="reservation-text">
+
+            <span>Reservation</span>
+
+            <h2>Book Your Table</h2>
+
+
+        </div>
+
+        <form class="reservation-form">
+
+            <div class="input-box">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <input type="date">
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-regular fa-clock"></i>
+
+                <input type="time">
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-users"></i>
+
+                <select>
+
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3 People</option>
+                    <option>4 People</option>
+                    <option>5+ People</option>
+
+                </select>
+
+            </div>
+
+            <button type="submit" class="primary-btn">
+
+                Book Now
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- ===================== FOOTER ====================== -->
+
+<footer id="contact">
+
+    <div class="container footer-container">
+
+        <!-- Logo -->
+
+        <div class="footer-box">
+
+            <h2>Savory</h2>
+
+            <span>Restaurant</span>
+
+            <p>
+                Good Food. Great Experience.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#menu">Menu</a></li>
+
+                <li><a href="#reservation">Reservation</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Opening Hours -->
+
+        <div class="footer-box">
+
+            <h3>Opening Hours</h3>
+
+            <p>Monday - Friday</p>
+            <p>11:00 AM - 10:00 PM</p>
+
+            <br>
+
+            <p>Saturday - Sunday</p>
+            <p>10:00 AM - 11:00 PM</p>
+
+        </div>
+
+        <!-- Contact -->
+
+        <div class="footer-box">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fas fa-map-marker-alt"></i>
+                123 Flavor Street, Food City
+            </p>
+
+            <p>
+                <i class="fas fa-phone"></i>
+                +91 9876543210
+            </p>
+
+            <p>
+                <i class="fas fa-envelope"></i>
+                info@savory.com
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>
+            © 2026 Savory Restaurant. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ===================== JAVASCRIPT ====================== -->
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
